@@ -1,0 +1,11 @@
+# This repo is for release artifacts only. Keep source and keys out.
+*
+!.gitignore
+!README.md
+!LICENSE
+!latest.json
+!*.tar.gz
+!*.sig
+!*.dmg
+!.github/
+!.github/**
